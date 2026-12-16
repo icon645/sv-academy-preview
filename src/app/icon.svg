@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" role="img" aria-labelledby="title desc">
+  <title id="title">S.V. Academy</title>
+  <desc id="desc">Shield monogram logo placeholder for S.V. Academy. Replace this file with the original academy artwork.</desc>
+  <defs>
+    <linearGradient id="shieldFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#174B35"/>
+      <stop offset="1" stop-color="#0B1C15"/>
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8C9AD"/>
+      <stop offset="0.5" stop-color="#68B67D"/>
+      <stop offset="1" stop-color="#287A50"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 4 110 21v38c0 31-21 52-50 67C31 111 10 90 10 59V21L60 4Z" fill="url(#shieldFill)" stroke="url(#shieldStroke)" stroke-width="3"/>
+  <path d="M60 13 101 28v31c0 26-17 44-41 57-24-13-41-31-41-57V28l41-15Z" fill="none" stroke="#68B67D" stroke-opacity="0.35" stroke-width="1"/>
+  <path d="M32 42h56M32 45h56" stroke="#68B67D" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#F5F7F4" letter-spacing="1">S.V.</text>
+  <text x="60" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#A8C9AD" letter-spacing="3">ACADEMY</text>
+  <path d="M42 102h36" stroke="#68B67D" stroke-width="1.5"/>
+  <text x="60" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="5.4" fill="#829487" letter-spacing="1.2">LEARN · ANALYSE · GROW</text>
+</svg>
